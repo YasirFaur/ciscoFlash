@@ -224,6 +224,12 @@ header h1 {
     margin-bottom: 15px;
 }
 
+.term-image {
+    border-top: 2px solid #f6f6f3;
+    border-bottom: 2px solid #f6f6f3;    
+    border-radius: 6px;
+}
+
 /* Header container with clean separation */
 .term-header {
     display: flex;
