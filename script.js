@@ -1,1 +1,629 @@
-(function(_0x29e7b5,_0x227b88){const _0x585df3=_0x51fa,_0x5f1cdb=_0x29e7b5();while(!![]){try{const _0x5ddb3b=-parseInt(_0x585df3(0xe0))/0x1*(-parseInt(_0x585df3(0xd9))/0x2)+-parseInt(_0x585df3(0x9a))/0x3*(-parseInt(_0x585df3(0xba))/0x4)+parseInt(_0x585df3(0xa1))/0x5+-parseInt(_0x585df3(0xd1))/0x6*(parseInt(_0x585df3(0x84))/0x7)+parseInt(_0x585df3(0xd5))/0x8+-parseInt(_0x585df3(0xce))/0x9+-parseInt(_0x585df3(0x92))/0xa*(parseInt(_0x585df3(0x85))/0xb);if(_0x5ddb3b===_0x227b88)break;else _0x5f1cdb['push'](_0x5f1cdb['shift']());}catch(_0x35c11c){_0x5f1cdb['push'](_0x5f1cdb['shift']());}}}(_0x2bc9,0x40067));let rate_of_speach=0.7;function getLongestWord(_0xc65064){const _0x5ae56a=_0x51fa;if(!_0xc65064)return'';const _0x2ab821=_0xc65064['split'](/\s+/);let _0x5bc2e7='';return _0x2ab821[_0x5ae56a(0x87)](_0x58b379=>{const _0x491390=_0x5ae56a,_0x3ccef7=_0x58b379[_0x491390(0xac)](/^[^a-zA-Z0-9]+|[^a-zA-Z0-9]+$/g,'');_0x3ccef7[_0x491390(0xa2)]>_0x5bc2e7[_0x491390(0xa2)]&&(_0x5bc2e7=_0x3ccef7);}),_0x5bc2e7;}function initTermsListSorting(){const _0x5a66e1=_0x51fa,_0x44a631=document[_0x5a66e1(0xf9)]('terms-list');if(!_0x44a631)return;const _0x1664a6=Array[_0x5a66e1(0x99)](_0x44a631[_0x5a66e1(0xd4)]('li'));_0x1664a6['sort']((_0x5a1ad8,_0x404a11)=>_0x5a1ad8[_0x5a66e1(0x86)][_0x5a66e1(0xe3)]()[_0x5a66e1(0xe1)](_0x404a11[_0x5a66e1(0x86)][_0x5a66e1(0xe3)]())),_0x44a631[_0x5a66e1(0xb9)]='',_0x1664a6[_0x5a66e1(0x87)](_0x3fd997=>_0x44a631[_0x5a66e1(0xf6)](_0x3fd997));}function _0x51fa(_0x2302cc,_0x55ff8d){_0x2302cc=_0x2302cc-0x78;const _0x2bc9fa=_0x2bc9();let _0x51fa65=_0x2bc9fa[_0x2302cc];return _0x51fa65;}function initSearchLogic(){const _0x26548a=_0x51fa,_0x59f81b=document[_0x26548a(0xf9)](_0x26548a(0x81));if(!_0x59f81b)return;_0x59f81b['addEventListener']('input',()=>{const _0x106293=_0x26548a,_0x272874=_0x59f81b['value'][_0x106293(0xaf)]()[_0x106293(0xe3)](),_0x22a097=document[_0x106293(0xbf)](_0x106293(0xc8));_0x22a097[_0x106293(0x87)](_0x215007=>{const _0x3dfc52=_0x106293,_0x576c53=_0x215007['textContent'][_0x3dfc52(0xaf)]();_0x215007[_0x3dfc52(0xa4)][_0x3dfc52(0xbc)]=_0x576c53[_0x3dfc52(0xa6)](_0x272874)?'':_0x3dfc52(0x78);});});}function initTermCounter(){const _0x411295=_0x51fa,_0x16aa06=document[_0x411295(0xbf)]('ol\x20li')[_0x411295(0xa2)],_0x2ed369=document[_0x411295(0xf9)](_0x411295(0x91));_0x2ed369&&(_0x2ed369[_0x411295(0x86)]='[\x20'+_0x16aa06+'\x20terms\x20]');}function initSpeechSynthesis(){const _0x153b4c=_0x51fa,_0x44d726=document[_0x153b4c(0xf9)](_0x153b4c(0x93)),_0x426e61=document['querySelector'](_0x153b4c(0xec));if(_0x44d726&&_0x426e61&&_0x153b4c(0xa3)in window){let _0x34c49e=new SpeechSynthesisUtterance();_0x34c49e[_0x153b4c(0xc5)]=_0x153b4c(0xe5),_0x44d726['addEventListener']('click',()=>{const _0x2c591c=_0x153b4c;window['speechSynthesis'][_0x2c591c(0xc4)]?(window[_0x2c591c(0xa3)][_0x2c591c(0xbd)](),_0x44d726['innerText']=_0x2c591c(0xdc)):(_0x34c49e[_0x2c591c(0xed)]=_0x426e61[_0x2c591c(0x7e)],_0x34c49e[_0x2c591c(0xeb)]=()=>{const _0x27a7e3=_0x2c591c;_0x44d726['innerText']=_0x27a7e3(0xdc);},_0x34c49e[_0x2c591c(0xb5)]=()=>{const _0x57381d=_0x2c591c;_0x44d726['innerText']=_0x57381d(0xdc);},_0x34c49e[_0x2c591c(0xad)]=rate_of_speach,window['speechSynthesis'][_0x2c591c(0xef)](_0x34c49e),_0x44d726[_0x2c591c(0x7e)]=_0x2c591c(0x95));});}}function initFocusMode(){const _0x207c5b=_0x51fa,_0x8a01da=document['getElementById'](_0x207c5b(0x9d)),_0x503b9e=document['getElementById'](_0x207c5b(0xe8)),_0x55fc3a=document[_0x207c5b(0xf9)]('practice-line'),_0x15273b=document[_0x207c5b(0xf9)](_0x207c5b(0xbb)),_0x1eeca9=document[_0x207c5b(0xf9)](_0x207c5b(0xd8)),_0x440a65=document[_0x207c5b(0xf9)](_0x207c5b(0x7f)),_0x353702=document[_0x207c5b(0xf9)](_0x207c5b(0xae)),_0x564115=document[_0x207c5b(0xf9)]('switch-mode-btn'),_0x20894d=document[_0x207c5b(0xbf)](_0x207c5b(0xdd));if(!_0x8a01da||!_0x20894d[_0x207c5b(0xa2)])return;const _0x4f8998=Array['from'](_0x20894d)['map'](_0x3282f0=>_0x3282f0[_0x207c5b(0x7e)][_0x207c5b(0xe3)]());let _0x3cffb2=0x0,_0xe56f3f='',_0x3ecdf0=0x0;function _0x37c1e9(_0x51f5e0){const _0x36ef82=_0x207c5b;if(_0x51f5e0===0x0)return'[\x20📈\x20Switch\x20to\x20Cumulative\x20Mode\x20]';if(_0x51f5e0===0x1)return _0x36ef82(0xcc);return'[\x20🎯\x20Switch\x20to\x20Single\x20Line\x20Mode\x20]';}function _0x793941(){const _0x2d5798=_0x207c5b;if(_0x1eeca9)_0x1eeca9[_0x2d5798(0x97)]=!![];if(_0x440a65)_0x440a65['disabled']=!![];_0x353702&&(_0x353702['style'][_0x2d5798(0xc3)]=_0x2d5798(0xb0),_0x353702[_0x2d5798(0x7e)]=_0x2d5798(0xcb));}function _0x5a26f4(){const _0x323811=_0x207c5b;_0x1eeca9&&(_0x1eeca9[_0x323811(0x97)]=![],_0x1eeca9[_0x323811(0x8c)]());if(_0x440a65)_0x440a65[_0x323811(0x97)]=![];if(_0x353702)_0x353702['innerText']='';}function _0x39e42f(_0x50e414){const _0x25df43=_0x207c5b;if('speechSynthesis'in window){window[_0x25df43(0xa3)]['cancel'](),_0x793941();const _0x3d7ee6=new SpeechSynthesisUtterance(_0x50e414);_0x3d7ee6[_0x25df43(0xc5)]=_0x25df43(0xe5),_0x3d7ee6[_0x25df43(0xad)]=rate_of_speach,_0x3d7ee6['onend']=()=>{_0x5a26f4();},_0x3d7ee6['onerror']=()=>{_0x5a26f4();},window[_0x25df43(0xa3)][_0x25df43(0xef)](_0x3d7ee6);}else _0x5a26f4();}function _0x20b6a1(_0xa00dca){const _0x36cc87=_0x207c5b;if(_0xa00dca<_0x4f8998[_0x36cc87(0xa2)]){let _0x19de71='';if(_0x3ecdf0===0x0)_0x19de71=_0x4f8998[_0xa00dca];else{if(_0x3ecdf0===0x1)_0x19de71=_0x4f8998[_0x36cc87(0xde)](0x0,_0xa00dca+0x1)[_0x36cc87(0xea)]('\x0a');else _0x3ecdf0===0x2&&(_0x19de71=_0x4f8998['slice'](_0xa00dca)['join']('\x0a'));}_0xe56f3f=getLongestWord(_0x4f8998[_0xa00dca]),_0x55fc3a[_0x36cc87(0x7e)]=_0x19de71,_0x15273b&&(_0x15273b[_0x36cc87(0x7e)]=_0x36cc87(0xb3)+_0xe56f3f+'\x22:'),_0x1eeca9[_0x36cc87(0xc7)]='',_0x39e42f(_0x19de71);}else _0x55fc3a[_0x36cc87(0x7e)]=_0x36cc87(0xcd),document[_0x36cc87(0x7d)](_0x36cc87(0x9b))['style'][_0x36cc87(0xbc)]=_0x36cc87(0x78);}_0x8a01da['addEventListener'](_0x207c5b(0xd0),_0x2444fc=>{const _0x1142f2=_0x207c5b;_0x2444fc[_0x1142f2(0xdf)]();if(_0x503b9e[_0x1142f2(0xa4)][_0x1142f2(0xbc)]==='none'){_0x503b9e[_0x1142f2(0xa4)][_0x1142f2(0xbc)]=_0x1142f2(0xab),_0x3cffb2=0x0,_0x3ecdf0=0x0;if(_0x564115)_0x564115[_0x1142f2(0x7e)]=_0x37c1e9(_0x3ecdf0);document[_0x1142f2(0x7d)](_0x1142f2(0x9b))[_0x1142f2(0xa4)][_0x1142f2(0xbc)]='flex',_0x20b6a1(_0x3cffb2);}else{_0x503b9e['style'][_0x1142f2(0xbc)]=_0x1142f2(0x78);if(_0x1142f2(0xa3)in window)window[_0x1142f2(0xa3)]['cancel']();}});_0x564115&&_0x564115['addEventListener'](_0x207c5b(0xd0),_0x1a3173=>{const _0x26c382=_0x207c5b;_0x1a3173['preventDefault'](),_0x3ecdf0=(_0x3ecdf0+0x1)%0x3,_0x564115[_0x26c382(0x7e)]=_0x37c1e9(_0x3ecdf0),_0x3cffb2=0x0,document[_0x26c382(0x7d)](_0x26c382(0x9b))[_0x26c382(0xa4)][_0x26c382(0xbc)]='flex',_0x20b6a1(_0x3cffb2);});function _0x390a03(){const _0x42ae91=_0x207c5b;if(_0x1eeca9[_0x42ae91(0x97)])return;const _0x3cc483=_0x1eeca9[_0x42ae91(0xc7)][_0x42ae91(0xe3)]();if(_0x3cc483[_0x42ae91(0xaf)]()===_0xe56f3f[_0x42ae91(0xaf)]())_0x353702[_0x42ae91(0xa4)][_0x42ae91(0xc3)]=_0x42ae91(0x98),_0x353702[_0x42ae91(0x7e)]=_0x42ae91(0xf8),_0x3cffb2++,setTimeout(()=>{_0x20b6a1(_0x3cffb2);},0x3e8);else{_0x353702[_0x42ae91(0xa4)]['color']=_0x42ae91(0xfb),_0x353702[_0x42ae91(0x7e)]='Incorrect.\x20Try\x20again!';let _0xffe826=_0x4f8998[_0x3cffb2];if(_0x3ecdf0===0x1)_0xffe826=_0x4f8998[_0x42ae91(0xde)](0x0,_0x3cffb2+0x1)['join']('\x0a');if(_0x3ecdf0===0x2)_0xffe826=_0x4f8998[_0x42ae91(0xde)](_0x3cffb2)[_0x42ae91(0xea)]('\x0a');_0x39e42f(_0xffe826);}}_0x440a65[_0x207c5b(0xc1)](_0x207c5b(0xd0),_0x390a03),_0x1eeca9[_0x207c5b(0xc1)]('keypress',_0x1ee310=>{const _0x1d0b37=_0x207c5b;if(_0x1ee310[_0x1d0b37(0xe6)]===_0x1d0b37(0x83))_0x390a03();});}function initSearchShortcuts(){const _0x8cda70=_0x51fa;document[_0x8cda70(0xc1)](_0x8cda70(0xe9),_0x3859df=>{const _0x4ed645=_0x8cda70,_0x584503=document[_0x4ed645(0xf9)](_0x4ed645(0x81));if(!_0x584503)return;_0x3859df['key']==='/'&&document[_0x4ed645(0xf5)]!==_0x584503&&(_0x3859df[_0x4ed645(0xdf)](),_0x584503['focus']()),(_0x3859df['ctrlKey']||_0x3859df[_0x4ed645(0xb8)])&&_0x3859df[_0x4ed645(0xc9)]===_0x4ed645(0xb4)&&(_0x3859df[_0x4ed645(0xdf)](),_0x584503[_0x4ed645(0x8c)](),_0x584503[_0x4ed645(0xa0)]());});}function _0x2bc9(){const _0x5d170f=['paste','.designer-name','term-count','3930oCLeBQ','speak-btn','tagName','[\x20⏹️\x20Stop\x20]','[🎓\x20Mastery\x20Card]','disabled','#68d391','from','15vxYDDu','.practice-controls','cut','practice-btn','touchend','className','select','553280SUGDPU','length','speechSynthesis','style','ceil','includes','createElement','setItem','INPUT','section.term-section\x20h1','block','replace','rate','practice-feedback','toLowerCase','#e2e8f0','f12','Yasir\x20Faur','Type\x20\x22','KeyK','onerror','copyright','#test-box\x20.practice-controls','metaKey','innerHTML','206660UqAOwm','practice-prompt','display','cancel','Achievement_card.html','querySelectorAll','activeTermTitle','addEventListener','body','color','speaking','lang','mastery-card-btn','value','#terms-list\x20li','code','keypress','🎧\x20Listening...\x20Please\x20wait','[\x20📉\x20Switch\x20to\x20Sliding\x20Mode\x20]','🎉\x20Excellent!\x20You\x20have\x20completed\x20all\x20sentences.','1283265qTVGts','.term-header','click','6PDbIcK','test-submit-btn','ctrlKey','getElementsByTagName','3357136qNwDjX','test-btn','shiftKey','user-input','2202RDhBBo','🎉\x20Excellent!\x20You\x20passed\x20the\x20test\x20for\x20all\x20sentences.','target','[\x20🔊\x20Listen\x20]','.term-overview\x20span','slice','preventDefault','37nykoqv','localeCompare','back-link','trim','test-box','en-US','key','flex','practice-box','keydown','join','onend','.term-overview','text','mouseenter','speak','Created\x20by\x20<span\x20class=\x22designer-name\x22>Yasir\x20Faur</span>,\x20all\x20rights\x20reserved\x20©\x202026','insertAdjacentElement','terms-list','footer','clientHeight','activeElement','appendChild','TEXTAREA','Correct!','getElementById','Unauthorized\x20copy\x20detected.','#fc8181','none','error','touchstart','drop','scrollTop','querySelector','innerText','submit-btn','location','search-input','p.term-overview','Enter','746137YaUODA','8899OvInyS','textContent','forEach','copy','afterend','.copyright','href','focus','selectstart','contextmenu'];_0x2bc9=function(){return _0x5d170f;};return _0x2bc9();}function initTestMode(){const _0x4e3965=_0x51fa,_0x36b7c2=document[_0x4e3965(0xf9)](_0x4e3965(0xd6)),_0xc3e59f=document[_0x4e3965(0xf9)](_0x4e3965(0xe4)),_0xfc4e49=document['getElementById']('test-sentence'),_0x209b06=document[_0x4e3965(0xf9)]('test-input'),_0xc9cf2a=document[_0x4e3965(0xf9)](_0x4e3965(0xd2)),_0x4c2fed=document['getElementById']('test-feedback'),_0x447295=document[_0x4e3965(0x7d)](_0x4e3965(0xec)),_0x561864=document[_0x4e3965(0xbf)](_0x4e3965(0xdd));if(!_0x36b7c2||!_0x561864[_0x4e3965(0xa2)]||!_0x447295)return;const _0x482dfd=Array['from'](_0x561864)['map'](_0x54f617=>_0x54f617[_0x4e3965(0x7e)][_0x4e3965(0xe3)]());let _0x38341b=0x0,_0xd08c19='';function _0x282f9b(_0x293209){const _0x3c87f5=_0x4e3965;if(!(_0x3c87f5(0xa3)in window))return;window[_0x3c87f5(0xa3)][_0x3c87f5(0xbd)]();const _0x14fe79=new SpeechSynthesisUtterance(_0x293209);_0x14fe79['rate']=rate_of_speach,_0x14fe79[_0x3c87f5(0xc5)]=_0x3c87f5(0xe5),window[_0x3c87f5(0xa3)][_0x3c87f5(0xef)](_0x14fe79);}function _0x1f732c(_0x2eea1e){const _0x22212e=_0x4e3965;if(_0x2eea1e<_0x482dfd[_0x22212e(0xa2)]){const _0x4430f2=_0x482dfd[_0x2eea1e];_0xd08c19=getLongestWord(_0x4430f2);const _0x43c74a=_0x4430f2[_0x22212e(0xac)](new RegExp('\x5cb'+_0xd08c19+'\x5cb','gi'),'__________'),_0x4ede35=_0x4430f2[_0x22212e(0xac)](new RegExp('\x5cb'+_0xd08c19+'\x5cb','gi'),'');_0xfc4e49['innerText']=_0x43c74a,_0x209b06[_0x22212e(0xc7)]='',_0x4c2fed[_0x22212e(0x7e)]='',_0x209b06[_0x22212e(0x8c)](),_0x282f9b(_0x4ede35);}else _0xfc4e49[_0x22212e(0x7e)]=_0x22212e(0xda),document[_0x22212e(0x7d)]('#test-box\x20.practice-controls')['style'][_0x22212e(0xbc)]=_0x22212e(0x78);}_0x36b7c2[_0x4e3965(0xc1)]('click',_0x1e20ac=>{const _0x51f4cc=_0x4e3965;_0x1e20ac[_0x51f4cc(0xdf)]();if(_0x51f4cc(0xa3)in window)window['speechSynthesis']['cancel']();_0xc3e59f[_0x51f4cc(0xa4)]['display']==='none'?(_0x447295[_0x51f4cc(0xa4)][_0x51f4cc(0xbc)]=_0x51f4cc(0x78),_0xc3e59f[_0x51f4cc(0xa4)][_0x51f4cc(0xbc)]=_0x51f4cc(0xab),_0x38341b=0x0,document[_0x51f4cc(0x7d)](_0x51f4cc(0xb7))[_0x51f4cc(0xa4)]['display']=_0x51f4cc(0xe7),_0x1f732c(_0x38341b)):(_0xc3e59f[_0x51f4cc(0xa4)][_0x51f4cc(0xbc)]=_0x51f4cc(0x78),_0x447295[_0x51f4cc(0xa4)][_0x51f4cc(0xbc)]='block');});function _0x724c23(){const _0x14a063=_0x4e3965,_0x18ecd8=_0x209b06['value']['trim']();if(_0x18ecd8[_0x14a063(0xaf)]()===_0xd08c19['toLowerCase']())_0x4c2fed[_0x14a063(0xa4)][_0x14a063(0xc3)]=_0x14a063(0x98),_0x4c2fed[_0x14a063(0x7e)]=_0x14a063(0xf8),_0x38341b++,setTimeout(()=>{_0x1f732c(_0x38341b);},0x3e8);else{_0x4c2fed[_0x14a063(0xa4)]['color']=_0x14a063(0xfb),_0x4c2fed[_0x14a063(0x7e)]='Incorrect.\x20Try\x20again!';const _0x48ef7d=_0x482dfd[_0x38341b],_0x3023b5=_0x48ef7d['replace'](new RegExp('\x5cb'+_0xd08c19+'\x5cb','gi'),'');_0x282f9b(_0x3023b5);}}_0xc9cf2a['addEventListener']('click',_0x724c23),_0x209b06[_0x4e3965(0xc1)](_0x4e3965(0xca),_0x4237d6=>{const _0x3533e2=_0x4e3965;if(_0x4237d6[_0x3533e2(0xe6)]===_0x3533e2(0x83))_0x724c23();});}function preventInspection(){const _0x30f371=_0x51fa;document[_0x30f371(0xc1)](_0x30f371(0x8e),_0x2c2089=>_0x2c2089['preventDefault']()),document['addEventListener']('copy',_0x2b6728=>_0x2b6728[_0x30f371(0xdf)]()),document[_0x30f371(0xc1)](_0x30f371(0x9c),_0x1314bb=>_0x1314bb[_0x30f371(0xdf)]()),document['addEventListener'](_0x30f371(0x7b),_0x104e91=>_0x104e91[_0x30f371(0xdf)]()),document['addEventListener'](_0x30f371(0x8f),_0xa80fc9=>{return _0xa80fc9['preventDefault'](),![];},!![]),document[_0x30f371(0xc1)]('selectstart',_0x1c8b13=>{const _0x2f889b=_0x30f371;_0x1c8b13['target'][_0x2f889b(0x94)]!==_0x2f889b(0xa9)&&_0x1c8b13['target'][_0x2f889b(0x94)]!==_0x2f889b(0xf7)&&_0x1c8b13[_0x2f889b(0xdf)]();}),document[_0x30f371(0xc1)](_0x30f371(0xe9),_0x461456=>{const _0x213420=_0x30f371,_0x4072d5=_0x461456[_0x213420(0xe6)][_0x213420(0xaf)]();(_0x4072d5===_0x213420(0xb1)||_0x461456['ctrlKey']&&_0x461456[_0x213420(0xd7)]&&(_0x4072d5==='i'||_0x4072d5==='j'||_0x4072d5==='c')||_0x461456[_0x213420(0xd3)]&&(_0x4072d5==='u'||_0x4072d5==='v'||_0x4072d5==='p'))&&_0x461456['preventDefault']();});}function appendCopyright(){const _0x1e6ca6=_0x51fa,_0xf0eac9=document[_0x1e6ca6(0xa7)]('p');_0xf0eac9[_0x1e6ca6(0x9f)]='copyright',_0xf0eac9[_0x1e6ca6(0xb9)]=_0x1e6ca6(0xf0);const _0x5b6410=document['querySelector'](_0x1e6ca6(0xf3));_0x5b6410?_0x5b6410[_0x1e6ca6(0xf1)](_0x1e6ca6(0x89),_0xf0eac9):document[_0x1e6ca6(0xc2)][_0x1e6ca6(0xf6)](_0xf0eac9);}function initApp(){const _0x562e98=_0x51fa,_0x44f476=document[_0x562e98(0xa7)]('p');_0x44f476[_0x562e98(0x9f)]=_0x562e98(0xb6),_0x44f476[_0x562e98(0xb9)]=_0x562e98(0xf0);const _0x57d394=document[_0x562e98(0x7d)](_0x562e98(0xf3));_0x57d394?_0x57d394[_0x562e98(0xf1)](_0x562e98(0x89),_0x44f476):document[_0x562e98(0xc2)]['appendChild'](_0x44f476),setInterval(()=>{const _0x59a5d7=_0x562e98,_0x462b0e=document['querySelector'](_0x59a5d7(0x8a)),_0xba8d8=document[_0x59a5d7(0x7d)](_0x59a5d7(0x90));(!_0x462b0e||!_0xba8d8||_0xba8d8[_0x59a5d7(0x86)][_0x59a5d7(0xe3)]()!==_0x59a5d7(0xb2))&&(document[_0x59a5d7(0xc2)]['innerHTML']='',alert(_0x59a5d7(0xfa)));},0xbb8);}function preventInspection(){const _0x40c8e1=_0x51fa;document[_0x40c8e1(0xc1)]('contextmenu',_0x341976=>_0x341976[_0x40c8e1(0xdf)]()),document[_0x40c8e1(0xc1)](_0x40c8e1(0x88),_0x3ebd5f=>_0x3ebd5f['preventDefault']()),document['addEventListener']('cut',_0x1f9af1=>_0x1f9af1['preventDefault']()),document[_0x40c8e1(0xc1)](_0x40c8e1(0x8d),_0x53f8f9=>{const _0x24d74e=_0x40c8e1;_0x53f8f9[_0x24d74e(0xdb)][_0x24d74e(0x94)]!==_0x24d74e(0xa9)&&_0x53f8f9['target'][_0x24d74e(0x94)]!==_0x24d74e(0xf7)&&_0x53f8f9[_0x24d74e(0xdf)]();}),document[_0x40c8e1(0xc1)]('keydown',_0x5f0fce=>{const _0x467644=_0x40c8e1;(_0x5f0fce[_0x467644(0xe6)]==='F12'||_0x5f0fce[_0x467644(0xd3)]&&_0x5f0fce[_0x467644(0xd7)]&&(_0x5f0fce[_0x467644(0xe6)]==='I'||_0x5f0fce[_0x467644(0xe6)]==='J'||_0x5f0fce[_0x467644(0xe6)]==='C')||_0x5f0fce[_0x467644(0xd3)]&&_0x5f0fce[_0x467644(0xe6)]==='U')&&_0x5f0fce[_0x467644(0xdf)]();});}function initTermsListAutoScroll(){const _0x100f86=_0x51fa,_0x25c14d=document[_0x100f86(0xf9)](_0x100f86(0xf2));if(!_0x25c14d)return;let _0x56b25b=null;const _0x2ec5c2=()=>{if(_0x56b25b)return;_0x56b25b=setInterval(()=>{const _0x42eae9=_0x51fa,_0x4d69b2=Math[_0x42eae9(0xa5)](_0x25c14d['scrollTop']+_0x25c14d[_0x42eae9(0xf4)])>=_0x25c14d['scrollHeight'];_0x4d69b2?_0x25c14d['scrollTop']=0x0:_0x25c14d[_0x42eae9(0x7c)]+=0x1;},0x28);},_0x39d26c=()=>{clearInterval(_0x56b25b),_0x56b25b=null;};_0x2ec5c2(),_0x25c14d['addEventListener'](_0x100f86(0xee),_0x39d26c),_0x25c14d[_0x100f86(0xc1)]('mouseleave',_0x2ec5c2),_0x25c14d[_0x100f86(0xc1)](_0x100f86(0x7a),_0x39d26c,{'passive':!![]}),_0x25c14d[_0x100f86(0xc1)](_0x100f86(0x9e),_0x2ec5c2,{'passive':!![]});}function mastety_card_button(){const _0x1f5a3b=_0x51fa,_0xb4f50b=document[_0x1f5a3b(0x7d)](_0x1f5a3b(0xcf));if(_0xb4f50b){const _0x20e755=document['createElement']('a');_0x20e755[_0x1f5a3b(0x8b)]='#',_0x20e755['id']=_0x1f5a3b(0xc6),_0x20e755['className']=_0x1f5a3b(0xe2),_0x20e755['innerHTML']=_0x1f5a3b(0x96),_0xb4f50b[_0x1f5a3b(0xf6)](_0x20e755),_0x20e755[_0x1f5a3b(0xc1)]('click',function(_0x5b6601){const _0x30c8a3=_0x1f5a3b;_0x5b6601[_0x30c8a3(0xdf)]();const _0x5b1c21=document[_0x30c8a3(0x7d)]('section.term-section\x20h1')?document['querySelector'](_0x30c8a3(0xaa))[_0x30c8a3(0x7e)][_0x30c8a3(0xe3)]():'',_0x50b485=document[_0x30c8a3(0x7d)]('p.term-overview')?document[_0x30c8a3(0x7d)](_0x30c8a3(0x82))['innerHTML']['trim']():'';sessionStorage[_0x30c8a3(0xa8)](_0x30c8a3(0xc0),_0x5b1c21),sessionStorage['setItem']('activeTermDesc',_0x50b485),window[_0x30c8a3(0x80)][_0x30c8a3(0x8b)]=_0x30c8a3(0xbe);});}}document['addEventListener']('DOMContentLoaded',()=>{const _0x1242d5=_0x51fa;try{initTermsListSorting();}catch(_0x3886e5){console[_0x1242d5(0x79)](_0x3886e5);}try{initSearchLogic();}catch(_0x1fa1b0){console[_0x1242d5(0x79)](_0x1fa1b0);}try{initTermCounter();}catch(_0x1e9b17){console[_0x1242d5(0x79)](_0x1e9b17);}try{initSpeechSynthesis();}catch(_0x5b644b){console[_0x1242d5(0x79)](_0x5b644b);}try{initFocusMode();}catch(_0x55f44c){console[_0x1242d5(0x79)](_0x55f44c);}try{initSearchShortcuts();}catch(_0x3723aa){console[_0x1242d5(0x79)](_0x3723aa);}try{initTestMode();}catch(_0x17be63){console['error'](_0x17be63);}try{mastety_card_button();}catch(_0x32a428){console[_0x1242d5(0x79)](_0x32a428);}try{initApp();}catch(_0x3310aa){console[_0x1242d5(0x79)](_0x3310aa);}try{preventInspection();}catch(_0x195446){console[_0x1242d5(0x79)](_0x195446);}try{initTermsListAutoScroll();}catch(_0x5475bc){console[_0x1242d5(0x79)](_0x5475bc);}});
+let rate_of_speach = 0.7;
+// A2-B1: Find the longest word in text preserving hyphens for composite words
+function getLongestWord(text) {
+    if (!text) return '';
+
+    // A2-B1: Split text into individual words by spaces
+    const words = text.split(/\s+/);
+    let longest = '';
+
+    words.forEach(rawWord => {
+        // A2-B1: Trim outer punctuation marks only, keeping hyphens inside words
+        const cleanWord = rawWord.replace(/^[^a-zA-Z0-9]+|[^a-zA-Z0-9]+$/g, '');
+        
+        if (cleanWord.length > longest.length) {
+            longest = cleanWord;
+        }
+    });
+
+    return longest;
+}
+
+// Function to sort the terms list alphabetically
+function initTermsListSorting() {
+    const termsList = document.getElementById("terms-list");
+    if (!termsList) return;
+
+    const items = Array.from(termsList.getElementsByTagName("li"));
+    items.sort((a, b) => a.textContent.trim().localeCompare(b.textContent.trim()));
+
+    termsList.innerHTML = "";
+    items.forEach(item => termsList.appendChild(item));
+}
+
+// Function to handle index page search input in real-time
+function initSearchLogic() {
+    const searchInput = document.getElementById("search-input");
+    if (!searchInput) return;
+
+    // Trigger search on every input change (typing or deleting)
+    searchInput.addEventListener("input", () => {
+        const query = searchInput.value.toLowerCase().trim();
+        const items = document.querySelectorAll("#terms-list li");
+
+        items.forEach(item => {
+            const text = item.textContent.toLowerCase();
+            item.style.display = text.includes(query) ? "" : "none";
+        });
+    });
+}
+
+// Function to update the total count of terms
+function initTermCounter() {
+    const totalTerms = document.querySelectorAll('ol li').length;
+    const countElement = document.getElementById('term-count');
+    
+    if (countElement) {
+        countElement.textContent = `[ ${totalTerms} terms ]`;
+    }
+}
+
+// Function to handle global text-to-speech button
+function initSpeechSynthesis() {
+    const speakBtn = document.getElementById('speak-btn');
+    const overviewText = document.querySelector('.term-overview');
+
+    if (speakBtn && overviewText && 'speechSynthesis' in window) {
+        let utterance = new SpeechSynthesisUtterance();
+        utterance.lang = 'en-US';
+        
+
+        speakBtn.addEventListener('click', () => {
+            if (window.speechSynthesis.speaking) {
+                window.speechSynthesis.cancel();
+                speakBtn.innerText = '[ 🔊 Listen ]';
+            } else {
+                utterance.text = overviewText.innerText;
+                
+                utterance.onend = () => { speakBtn.innerText = '[ 🔊 Listen ]'; };
+                utterance.onerror = () => { speakBtn.innerText = '[ 🔊 Listen ]'; };
+
+                utterance.rate = rate_of_speach;
+                window.speechSynthesis.speak(utterance);
+                speakBtn.innerText = '[ ⏹️ Stop ]';
+            }
+        });
+    }
+}
+
+// Function to handle interactive focus, cumulative, and sliding modes
+function initFocusMode() {
+    const practiceBtn = document.getElementById('practice-btn');
+    const practiceBox = document.getElementById('practice-box');
+    const practiceLine = document.getElementById('practice-line');
+    const practicePrompt = document.getElementById('practice-prompt');
+    const userInput = document.getElementById('user-input');
+    const submitBtn = document.getElementById('submit-btn');
+    const feedback = document.getElementById('practice-feedback');
+    const switchModeBtn = document.getElementById('switch-mode-btn');
+    const overviewSpans = document.querySelectorAll('.term-overview span');
+
+    if (!practiceBtn || !overviewSpans.length) return;
+
+    // Convert span texts into lines array
+    const lines = Array.from(overviewSpans).map(span => span.innerText.trim());
+    let currentIndex = 0;
+    let targetWord = '';
+    
+    // Modes: 0 = Single Line, 1 = Cumulative, 2 = Sliding Window
+    let currentMode = 0;
+
+    // Helper text for mode button display
+    function getModeLabel(mode) {
+        if (mode === 0) return '[ 📈 Switch to Cumulative Mode ]';
+        if (mode === 1) return '[ 📉 Switch to Sliding Mode ]';
+        return '[ 🎯 Switch to Single Line Mode ]';
+    }
+
+    // Helper to lock inputs while speech is playing
+    function disableInputs() {
+        if (userInput) userInput.disabled = true;
+        if (submitBtn) submitBtn.disabled = true;
+        if (feedback) {
+            feedback.style.color = '#e2e8f0';
+            feedback.innerText = '🎧 Listening... Please wait';
+        }
+    }
+
+    // Helper to unlock inputs after speech finishes
+    function enableInputs() {
+        if (userInput) {
+            userInput.disabled = false;
+            userInput.focus();
+        }
+        if (submitBtn) submitBtn.disabled = false;
+        if (feedback) feedback.innerText = '';
+    }
+
+    // Function to speak current displayed text and control input locks
+    function speakText(text) {
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+            
+            // Lock inputs before starting audio
+            disableInputs();
+
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = rate_of_speach;
+
+            // Enable inputs when speech ends
+            utterance.onend = () => {
+                enableInputs();
+            };
+
+            // Enable inputs on speech error to avoid blocking user
+            utterance.onerror = () => {
+                enableInputs();
+            };
+
+            window.speechSynthesis.speak(utterance);
+        } else {
+            // Fallback if SpeechSynthesis is not supported
+            enableInputs();
+        }
+    }
+
+    // Function to load current view step
+    function loadStep(index) {
+        if (index < lines.length) {
+            let displayText = '';
+
+            if (currentMode === 0) {
+                // Mode 0: Single current line
+                displayText = lines[index];
+            } else if (currentMode === 1) {
+                // Mode 1: Cumulative from start to index
+                displayText = lines.slice(0, index + 1).join('\n');
+            } else if (currentMode === 2) {
+                // Mode 2: Sliding Window from current index to end
+                displayText = lines.slice(index).join('\n');
+            }
+
+            // Target word is always the longest in the focus line (lines[index])
+            targetWord = getLongestWord(lines[index]);
+            
+            practiceLine.innerText = displayText;
+            
+            if (practicePrompt) {
+                practicePrompt.innerText = `Type "${targetWord}":`;
+            }
+
+            userInput.value = '';
+            speakText(displayText);
+        } else {
+            practiceLine.innerText = '🎉 Excellent! You have completed all sentences.';
+            document.querySelector('.practice-controls').style.display = 'none';
+        }
+    }
+
+    // Toggle main practice box display
+    practiceBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (practiceBox.style.display === 'none') {
+            practiceBox.style.display = 'block';
+            currentIndex = 0;
+            currentMode = 0;
+            if (switchModeBtn) switchModeBtn.innerText = getModeLabel(currentMode);
+            document.querySelector('.practice-controls').style.display = 'flex';
+            loadStep(currentIndex);
+        } else {
+            practiceBox.style.display = 'none';
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        }
+    });
+
+    // Switch between all 3 modes sequentially
+    if (switchModeBtn) {
+        switchModeBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            currentMode = (currentMode + 1) % 3; // Cycle through 0, 1, 2
+            switchModeBtn.innerText = getModeLabel(currentMode);
+            
+            currentIndex = 0; // Reset index on mode change
+            document.querySelector('.practice-controls').style.display = 'flex';
+            loadStep(currentIndex);
+        });
+    }
+
+    // Check user text entry
+    function checkAnswer() {
+        if (userInput.disabled) return; // Prevent checking when locked
+
+        const val = userInput.value.trim();
+        if (val.toLowerCase() === targetWord.toLowerCase()) {
+            feedback.style.color = '#68d391';
+            feedback.innerText = 'Correct!';
+            currentIndex++;
+            setTimeout(() => {
+                loadStep(currentIndex);
+            }, 1000);
+        } else {
+            feedback.style.color = '#fc8181';
+            feedback.innerText = 'Incorrect. Try again!';
+            
+            // Re-read active text block on failure
+            let activeText = lines[currentIndex];
+            if (currentMode === 1) activeText = lines.slice(0, currentIndex + 1).join('\n');
+            if (currentMode === 2) activeText = lines.slice(currentIndex).join('\n');
+            
+            speakText(activeText);
+        }
+    }
+
+    submitBtn.addEventListener('click', checkAnswer);
+    userInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') checkAnswer();
+    });
+}
+
+// Function to setup global search shortcuts
+function initSearchShortcuts() {
+    document.addEventListener('keydown', (event) => {
+        const searchInput = document.getElementById('search-input');
+        if (!searchInput) return;
+
+        // Focus search input on '/' key press
+        if (event.key === '/' && document.activeElement !== searchInput) {
+            event.preventDefault(); // Prevent typing '/' inside input
+            searchInput.focus();
+        }
+
+        // Focus search input on Ctrl+K or Cmd+K key press
+        if ((event.ctrlKey || event.metaKey) && event.code === 'KeyK') {
+            event.preventDefault(); 
+            searchInput.focus();
+            searchInput.select();   
+        }
+    });
+}
+
+// Function to handle interactive test mode (Cloze test)
+function initTestMode() {
+    const testBtn = document.getElementById('test-btn');
+    const testBox = document.getElementById('test-box');
+    const testSentence = document.getElementById('test-sentence');
+    const testInput = document.getElementById('test-input');
+    const testSubmitBtn = document.getElementById('test-submit-btn');
+    const testFeedback = document.getElementById('test-feedback');
+    const overviewText = document.querySelector('.term-overview');
+    const overviewSpans = document.querySelectorAll('.term-overview span');
+
+    if (!testBtn || !overviewSpans.length || !overviewText) return;
+
+    // Convert span elements text into array
+    const lines = Array.from(overviewSpans).map(span => span.innerText.trim());
+    let currentIndex = 0;
+    let targetWord = '';
+
+    // Function to handle speech synthesis using global speech rate
+    function speakText(text) {
+        // Check if speech synthesis is supported
+        if (!('speechSynthesis' in window)) return;
+
+        // Cancel any ongoing speech before starting new speech
+        window.speechSynthesis.cancel();
+
+        // Create utterance instance and assign global speed rate
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.rate = rate_of_speach;
+        utterance.lang = 'en-US';
+
+        // Speak the text with current rate
+        window.speechSynthesis.speak(utterance);
+    }
+
+    // Function to load test step
+    function loadStep(index) {
+        if (index < lines.length) {
+            const currentLine = lines[index];
+            targetWord = getLongestWord(currentLine);
+
+            // Replace target word with blank spaces
+            const maskedLine = currentLine.replace(new RegExp(`\\b${targetWord}\\b`, 'gi'), '__________');
+            
+            // Text to speak without the target word
+            const speakableLine = currentLine.replace(new RegExp(`\\b${targetWord}\\b`, 'gi'), '');
+
+            testSentence.innerText = maskedLine;
+            testInput.value = '';
+            testFeedback.innerText = '';
+            testInput.focus();
+
+            speakText(speakableLine);
+        } else {
+            testSentence.innerText = '🎉 Excellent! You passed the test for all sentences.';
+            document.querySelector('#test-box .practice-controls').style.display = 'none';
+        }
+    }
+
+    // Toggle Test Me mode box and hide overview
+    testBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        
+        // Stop any running speech
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+
+        if (testBox.style.display === 'none') {
+            overviewText.style.display = 'none'; // Hide main overview text
+            testBox.style.display = 'block';
+            currentIndex = 0;
+            document.querySelector('#test-box .practice-controls').style.display = 'flex';
+            loadStep(currentIndex);
+        } else {
+            testBox.style.display = 'none';
+            overviewText.style.display = 'block'; // Show overview text again
+        }
+    });
+
+    // Check user answer
+    function checkAnswer() {
+        const val = testInput.value.trim();
+        if (val.toLowerCase() === targetWord.toLowerCase()) {
+            testFeedback.style.color = '#68d391';
+            testFeedback.innerText = 'Correct!';
+            currentIndex++;
+            setTimeout(() => {
+                loadStep(currentIndex);
+            }, 1000);
+        } else {
+            testFeedback.style.color = '#fc8181';
+            testFeedback.innerText = 'Incorrect. Try again!';
+            
+            // Re-read current sentence without the target word on error
+            const currentLine = lines[currentIndex];
+            const speakableLine = currentLine.replace(new RegExp(`\\b${targetWord}\\b`, 'gi'), '');
+            speakText(speakableLine);
+        }
+    }
+
+    testSubmitBtn.addEventListener('click', checkAnswer);
+    testInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') checkAnswer();
+    });
+}
+
+//Function to disable right click, shortcuts, copy, selection, and paste
+function preventInspection() {
+    // Disable right click globally
+    document.addEventListener("contextmenu", (e) => e.preventDefault());
+
+    // Disable copy, cut, and drop globally
+    document.addEventListener("copy", (e) => e.preventDefault());
+    document.addEventListener("cut", (e) => e.preventDefault());
+    document.addEventListener("drop", (e) => e.preventDefault());
+
+    // Block paste globally in the capture phase (works for dynamic/hidden inputs)
+    document.addEventListener("paste", (e) => {
+        e.preventDefault();
+        return false;
+    }, true);
+
+    // Disable text selection outside inputs
+    document.addEventListener("selectstart", (e) => {
+        if (e.target.tagName !== "INPUT" && e.target.tagName !== "TEXTAREA") {
+            e.preventDefault();
+        }
+    });
+
+    // Block keyboard shortcuts (Ctrl+V, Ctrl+U, F12)
+    document.addEventListener("keydown", (e) => {
+        const key = e.key.toLowerCase();
+        if (
+            key === "f12" ||
+            (e.ctrlKey && e.shiftKey && (key === "i" || key === "j" || key === "c")) ||
+            (e.ctrlKey && (key === "u" || key === "v" || key === "p"))
+        ) {
+            e.preventDefault();
+        }
+    });
+}
+
+// Function to append copyright notice after footer
+function appendCopyright() {
+    // Create the copyright element
+    const copyrightParagraph = document.createElement("p");
+    copyrightParagraph.className = "copyright";
+    
+    // Set text content and designer name
+    copyrightParagraph.innerHTML = 'Created by <span class="designer-name">Yasir Faur</span>, all rights reserved © 2026';
+
+    // Find the footer element
+    const footer = document.querySelector("footer");
+
+    // Insert the paragraph right after the footer
+    if (footer) {
+        footer.insertAdjacentElement("afterend", copyrightParagraph);
+    } else {
+        document.body.appendChild(copyrightParagraph);
+    }
+}
+
+// Function to append copyright and verify author name
+function initApp() {
+    // Create and attach copyright notice
+    const copyrightParagraph = document.createElement("p");
+    copyrightParagraph.className = "copyright";
+    copyrightParagraph.innerHTML = 'Created by <span class="designer-name">Yasir Faur</span>, all rights reserved © 2026';
+
+    const footer = document.querySelector("footer");
+    if (footer) {
+        footer.insertAdjacentElement("afterend", copyrightParagraph);
+    } else {
+        document.body.appendChild(copyrightParagraph);
+    }
+
+    // Check if element or author name is removed/modified
+    setInterval(() => {
+        const copyrightElem = document.querySelector(".copyright");
+        const designerNameElem = document.querySelector(".designer-name");
+
+        // Verify both element existence and exact designer name text
+        if (!copyrightElem || !designerNameElem || designerNameElem.textContent.trim() !== "Yasir Faur") {
+            // Break page functionality if copyright or name is deleted/altered
+            document.body.innerHTML = "";
+            alert("Unauthorized copy detected.");
+        }
+    }, 3000);
+}
+
+//Function to disable context menu, shortcuts, copying, and selection
+function preventInspection() {
+    // Disable right click
+    document.addEventListener("contextmenu", (e) => e.preventDefault());
+
+    // Disable selection and copy events
+    document.addEventListener("copy", (e) => e.preventDefault());
+    document.addEventListener("cut", (e) => e.preventDefault());
+    document.addEventListener("selectstart", (e) => {
+        // Allow selection inside input elements only
+        if (e.target.tagName !== "INPUT" && e.target.tagName !== "TEXTAREA") {
+            e.preventDefault();
+        }
+    });
+
+    // Disable F12 and inspect key combinations
+    document.addEventListener("keydown", (e) => {
+        if (
+            e.key === "F12" ||
+            (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J" || e.key === "C")) ||
+            (e.ctrlKey && e.key === "U")
+        ) {
+            e.preventDefault();
+        }
+    });
+}
+
+// Function to handle terms list auto scroll
+function initTermsListAutoScroll() {
+    // Get list element
+    const termsList = document.getElementById('terms-list');
+    if (!termsList) return;
+
+    let scrollInterval = null;
+
+    // Start auto scroll logic
+    const startAutoScroll = () => {
+        if (scrollInterval) return;
+        scrollInterval = setInterval(() => {
+            // Check scroll reach end point accurately
+            const isAtBottom = Math.ceil(termsList.scrollTop + termsList.clientHeight) >= termsList.scrollHeight;
+            
+            if (isAtBottom) {
+                // Reset smoothly to top
+                termsList.scrollTop = 0;
+            } else {
+                // Increment scroll position
+                termsList.scrollTop += 1;
+            }
+        }, 40);
+    };
+
+    // Stop auto scroll logic
+    const stopAutoScroll = () => {
+        clearInterval(scrollInterval);
+        scrollInterval = null;
+    };
+
+    // Begin scrolling
+    startAutoScroll();
+
+    // Event listeners for user interaction
+    termsList.addEventListener('mouseenter', stopAutoScroll);
+    termsList.addEventListener('mouseleave', startAutoScroll);
+    termsList.addEventListener('touchstart', stopAutoScroll, { passive: true });
+    termsList.addEventListener('touchend', startAutoScroll, { passive: true });
+}
+
+function mastety_card_button(){
+
+    const termHeader = document.querySelector(".term-header");
+
+    if (termHeader) {
+        // Create the new card button element
+        const cardBtn = document.createElement("a");
+        cardBtn.href = "#";
+        cardBtn.id = "mastery-card-btn";
+        cardBtn.className = "back-link";
+        cardBtn.innerHTML = "[🎓 Mastery Card]";
+
+        // Append button to the header
+        termHeader.appendChild(cardBtn);
+
+        //Click handler to extract HTML content with spans intact
+        cardBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+
+            const termTitle = document.querySelector("section.term-section h1") 
+                ? document.querySelector("section.term-section h1").innerText.trim() 
+                : "";
+
+            // Extract raw HTML to keep all <span> tags
+            const termDesc = document.querySelector("p.term-overview") 
+                ? document.querySelector("p.term-overview").innerHTML.trim() 
+                : "";
+
+            // Store raw HTML locally
+            sessionStorage.setItem("activeTermTitle", termTitle);
+            sessionStorage.setItem("activeTermDesc", termDesc);       
+            
+            // Navigate to testing hall
+            window.location.href = 'Achievement_card.html';
+        });
+    }
+}
+
+//listen for when the user leaves the browser window
+window.addEventListener('blur',function(){
+    //select the main term overview paragraph element
+    const overview = document.querySelector('p.term-overview');
+    //check if the overview exists and no warning is shown yet
+    if (overview && !document.querySelector('p.focus-warning')){
+        //creat a new paragraph element for the warning
+        const warning = document.createElement('p');
+        //add a css class to style and track the warning 
+        warning.className = 'focus-warning';
+        //set the text color to red
+        warning.style.color = '#ff4d4d';
+        //allow newline characters to break lines in css
+        warning.style.whiteSpace = 'pre-line';
+        //store the six focus alert messages inside an array
+        const alerts = [
+                        'Focus Alert: You read the words, but you may not understand what the text really means.\n Take a breath and reread.',
+                        'Focus Alert: It is harder to remember the ideas later if you do not pay attention now.\n Take a breath and reread.',
+                        'Focus Alert: You may lose the link between sentences and miss the main idea of the text.\n <br>Take a breath and reread.',
+                        'Focus Alert: You often need to read the same part again, so you finish more slowly.\n Take a breath and reread.',
+                        'Focus Alert: You can feel bored or frustrated, and you may want to stop reading the text.\n Take a breath and reread.',
+                        'Focus Alert: The text looks familiar, so you think you know it, but you really do not.\n Take a breath and reread.'
+        ];
+        //pick a random alert message from the array
+        const randomIndex = Math.floor(Math.random()*alerts.length);
+        //set the chosen warning message text inside the paragraph
+        warning.textContent = alerts[randomIndex];
+        //insert the warning paragraph right after the overview
+        overview.insertAdjacentElement('afterend', warning);
+    }
+});
+
+// Main event handler to initialize all functions
+document.addEventListener("DOMContentLoaded", () => {
+    // 1. Initialize core feature systems
+    //try { initSpeechRateControl(); } catch (e) { console.error(e); }
+    try { initTermsListSorting(); } catch (e) { console.error(e); }
+    try { initSearchLogic(); } catch (e) { console.error(e); }
+    try { initTermCounter(); } catch (e) { console.error(e); }
+    try { initSpeechSynthesis(); } catch (e) { console.error(e); }
+    try { initFocusMode(); } catch (e) { console.error(e); }
+    try { initSearchShortcuts(); } catch (e) { console.error(e); }
+    try { initTestMode(); } catch (e) { console.error(e); }
+    try{ mastety_card_button(); } catch (e) { console.error(e); }
+
+    // 2. Initialize copyright & integrity checks
+    try { initApp(); } catch (e) { console.error(e); }
+
+    // 3. Apply inspection protection last
+    //try { preventInspection(); } catch (e) { console.error(e); }
+
+    try { initTermsListAutoScroll(); } catch (e) { console.error(e); }
+
+});
